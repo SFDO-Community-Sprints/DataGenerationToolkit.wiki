@@ -14,11 +14,16 @@
 ## SCREEN 3
 ![](https://github.com/SFDO-Sprint-2019-Philadelphia/DataGenerationTool/blob/master/Assets/Screen%203A.JPG?raw=true)
 * Logic - only display this screen if User selected the "Generate all permutations based on selected criteria" for any object(s) on Screen 2
-* For each object and field(s) selected on Screen 2, user will indicate whether or not the field should be included in 
+* For each object and field(s) selected on Screen 2, user will indicate whether or not the field should be included in specific permutation of data set the tool generates
 
 ## SCREEN 4
-* Confirm org will be added to Sandbox
+* Message displays to confirm generated data will be added to Sandbox
 * Button - GENERATE MY DATA!
 
 ## SCREEN 5
 ![](https://github.com/SFDO-Sprint-2019-Philadelphia/DataGenerationTool/blob/master/Assets/Last%20Screen.jpg)
+* Include link to download ZIP file
+* Display Status Message and Error Log (if applicable?)
+  * Status messaging should include:
+    * Number of records created for each Object
+    * _What else?!_
