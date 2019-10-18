@@ -17,6 +17,7 @@
 * For each object and field(s) selected on Screen 2, user will indicate whether or not the field should be included in specific permutation of data set the tool generates
 
 ## SCREEN 4
+![](https://github.com/SFDO-Sprint-2019-Philadelphia/DataGenerationTool/blob/master/Assets/IMG_8750.jpg)
 * Message displays to confirm generated data will be added to Sandbox
 * Button - GENERATE MY DATA!
 
