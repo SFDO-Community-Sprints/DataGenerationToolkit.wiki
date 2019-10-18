@@ -1,6 +1,5 @@
 ## SCREEN 1
-
-![](https://github.com/SFDO-Sprint-2019-Philadelphia/DataGenerationTool/blob/master/Screen%201.JPG)
+<img src="https://github.com/SFDO-Sprint-2019-Philadelphia/DataGenerationTool/blob/master/Screen%201.JPG" width=400>
 
 * When button is clicked, tool will pull org metadata, which informs what appears on Object Selection Screen
 
