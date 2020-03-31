@@ -1,1 +1,8 @@
-Welcome to the DataGenerationTool wiki!
+Welcome to the Salesforce Data Generation Tool wiki!
+
+![Astro, in a lion suit, with data raining from space around him.](/SFDO-Community-Sprints/DataGenerationTool/blob/master/Assets/Data%20Generation%20Logo%20Idea%20v01_small.png)
+
+# Table of Contents
+
+1. [UX ideas from Fall 2019 Philadelphia Sprint](/SFDO-Community-Sprints/DataGenerationTool/wiki/Data-Generation-Tool-UI-UX-Ideas).
+1. [Notes from Spring 2020 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationTool/wiki/Virtual-Spring-2020-Sprint-Notes).
