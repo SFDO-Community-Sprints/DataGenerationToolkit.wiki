@@ -46,7 +46,7 @@ Paul demonstrated SnowFakery and solicits feedback on modification to demo:
 
 He showed adding to the data schema YML files including adding Affiliations (npe5__Affiliation__c) to connect Contacts and Accounts with only 1 being primary per person. 
 
-_Question: what’s on your roadmap, Paul? _
+*Question: what’s on your roadmap, Paul?*
 * Bringing in data from other system
 * Permutations
 * Frontend ux 
@@ -83,11 +83,13 @@ _Question: what’s on your roadmap, Paul? _
 
 Person | Company/Organization
 -------|--------
+Michael Beaty |
+Rebecca Cole Sullivan|
 Aaron Crosman | Attain
-Tyler Woebkenberg | Salesforce.org
-Amanda | 
-Samantha |
-Rebecca |
 Chris |
-Paul | Salesforce.org
-Erin | Attain
+Paul Prescod| Salesforce.org
+Erin Schroder| Attain
+Samantha Shain|
+Amanda Styles| 
+Cassie Supilowski |
+Tyler Woebkenberg | Salesforce.org
