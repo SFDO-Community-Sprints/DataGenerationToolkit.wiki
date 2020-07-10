@@ -11,3 +11,4 @@ Welcome to the Salesforce Data Generation Tool wiki!
 
 1. [July 2020](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Meeting-July-2020)
 1. [May 2020](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Meeting-May-2020)
+1. [April 2020](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Meeting-April-2020)
