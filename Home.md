@@ -6,3 +6,7 @@ Welcome to the Salesforce Data Generation Tool wiki!
 
 1. [UX ideas from Fall 2019 Philadelphia Sprint](/SFDO-Community-Sprints/DataGenerationTool/wiki/Data-Generation-Tool-UI-UX-Ideas).
 1. [Notes from Spring 2020 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationTool/wiki/Spring-2020-Virtual-Sprint-Notes).
+
+# Project Meeting Notes
+
+1. [July 2020](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Meeting-July-2020)
