@@ -1,4 +1,4 @@
-Welcome to the Salesforce Data Generation Tool wiki!
+Welcome to the Salesforce Data Generation Toolkit wiki!
 
 ![Astro, in a lion suit, with data raining from space around him.](/SFDO-Community-Sprints/DataGenerationTool/blob/master/Assets/Data%20Generation%20Logo%20Idea%20v01_small.png)
 
