@@ -26,3 +26,4 @@ Over the course of this project the following people have contributed during spr
 | Cassie Supilowski     | [csupilow](https://github.com/csupilow)             | Virtual Mar. 2020, Virtual Sept. 2020              |
 | Amanda Styles         | [demanda](https://github.com/demanda)               | Virtual Mar. 2020                                  |
 | Tyler Woebkenberg     | [tylerw-sfdc](https://github.com/tylerw-sfdc)       | Virtual Mar. 2020                                  |
+| Deepmala Mehta        | [deepmalamehta](https://github.com/deepmalamehta.   | Virtual Feb. 2021                                  |
