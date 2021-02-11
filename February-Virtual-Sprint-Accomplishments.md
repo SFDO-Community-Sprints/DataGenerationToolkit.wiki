@@ -9,7 +9,7 @@
 
 # Enablement Team
 * Discussed objectives and messaging for sharing project achievements with the broader world
-* Primary objective:  How to get data into a Sandbox
+*** Primary objective:  How to get data into a Sandbox**
 * Admin audience:  Compliance and potential for career growth
 * Partner audience:  Skill up your team, provide services, be more efficient
 * Established goal of creating two pieces of content in Q2-2021.  (1) Contributing a post to the Salesforce Admins blog; (2) User Group Meeting In A Box
