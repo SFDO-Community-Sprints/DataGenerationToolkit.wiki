@@ -28,5 +28,5 @@ Over the course of this project the following people have contributed during spr
 | Kim Snipes            | [kimsnipes](https://github.com/kimsnipes)           | 2019 Philly Sprint                                 |
 | Cassie Supilowski     | [csupilow](https://github.com/csupilow)             | Virtual Mar. 2020, Virtual Sept. 2020, Virtual Feb. 2021              |
 | Amanda Styles         | [demanda](https://github.com/demanda)               | Virtual Mar. 2020                                  |
-| Junette Tan        | [tan-trac](https://github.com/tan-trac)   | Virtual Feb. 2021                                  |
+| Junette Tan        | [jtan-trac](https://github.com/jtan-trac)   | Virtual Feb. 2021                                  |
 | Tyler Woebkenberg     | [tylerw-sfdc](https://github.com/tylerw-sfdc)       | Virtual Mar. 2020                                  |
