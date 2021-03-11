@@ -13,7 +13,7 @@
 * Aaron Winters
 
 # Updates
-* Jess - finished recipe?
+* Jess - finished recipe started during sprint
 * Patrick - finished EDA recipe, some questions regarding best practices for CCI usage; EDA product team asked if we can submit EDA recipe as PR against EDA repo; Recommendation is to keep the sample/demonstration recipes in central location
 * Cori - sharing recipes for closed-source SFDO productions (e.g. FoundationConnect, etc); question is whether it is appropriate to share these recipes; Secured agreement from SF to share these types of recipes publicly
 * Paul - simplified handling of record types and package dependencies
