@@ -39,9 +39,9 @@ There was lots of discussion of the difference between having the UI off platfor
 
 A few rough drafts of structures were shared for discussion:
 
-![Simple diagram of Snowmakery flow concepts with Salesforce on the left and a Recipe Generator, Snowfakery, and CCI on the right.](/SFDO-Community-Sprints/DataGenerationToolkit/raw/master/Assets/ProposedToolFlow_20200923.png)
+![Simple diagram of Snowmakery flow concepts with Salesforce on the left and a Recipe Generator, Snowfakery, and CCI on the right.](/SFDO-Community-Sprints/DataGenerationToolkit/raw/main/Assets/ProposedToolFlow_20200923.png)
 
-![Hand drawn diagram of how an external UI might work including details like authentication.](/SFDO-Community-Sprints/DataGenerationToolkit/raw/master/Assets/ProposedToolFlow_Handdrawn.jpg)
+![Hand drawn diagram of how an external UI might work including details like authentication.](/SFDO-Community-Sprints/DataGenerationToolkit/raw/main/Assets/ProposedToolFlow_Handdrawn.jpg)
 
 That discussion lead Paul and Lawrence to start proof-of-concept tools of their own.
 * [Paul demo’ed](http://snowmakery.herokuapp.com/) an iteration of Aaron’s recipe editor based on JSON Schema:
@@ -53,11 +53,11 @@ Lawrence also prepared a series of diagrams that were more polished that the ini
 
 Four places the UI for the process outside of Salesforce:
 
-![Flow diagram for Snowmakery with an off-platform UI](/SFDO-Community-Sprints/DataGenerationToolkit/raw/master/Assets/snowmaker-structure-model4.png).
+![Flow diagram for Snowmakery with an off-platform UI](/SFDO-Community-Sprints/DataGenerationToolkit/raw/main/Assets/snowmaker-structure-model4.png).
 
 Five places the UI on platform but still leverages remote tools for on platform generation.
 
-![Flow diagram for Snowmakery with an on-platform UI and remote data generation](/SFDO-Community-Sprints/DataGenerationToolkit/raw/master/Assets/snowmaker-structure-model5.png)
+![Flow diagram for Snowmakery with an on-platform UI and remote data generation](/SFDO-Community-Sprints/DataGenerationToolkit/raw/main/Assets/snowmaker-structure-model5.png)
 
 As of this writing [Lawrence's full concept drawings](https://app.lucidchart.com/documents/embeddedchart/245061ca-3938-4a9c-bb70-69f2c0bf99d0) are here on Lucid Chart.
 
