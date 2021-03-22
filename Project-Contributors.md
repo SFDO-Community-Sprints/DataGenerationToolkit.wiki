@@ -30,3 +30,4 @@ Over the course of this project the following people have contributed during spr
 | Amanda Styles         | [demanda](https://github.com/demanda)               | Virtual Mar. 2020                                  |
 | Junette Tan        | [jtan-trac](https://github.com/jtan-trac)   | Virtual Feb. 2021                                  |
 | Tyler Woebkenberg     | [tylerw-sfdc](https://github.com/tylerw-sfdc)       | Virtual Mar. 2020                                  |
+| Aaron Winters         | [aaronwinters](https://github.com/aaronwinters)     | Virtual Feb. 2021                                  |
