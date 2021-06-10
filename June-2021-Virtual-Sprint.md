@@ -4,7 +4,7 @@ The June 2021 Sprint focused mainly on writing and editing Snowfakery recipes.
 
 * Supported three brand new recipe writers.
 * New training skillfully completed by Junette to support those new writers.
-* Fifteen Pull Requests with recipe contributions in two days, more expected as people finish up.
+* Fifteen Pull Requests with recipe contributions in two days, more expected as people finish up. Refined our process for reviewing and testing code contributions.
 * Progress toward a Snowfakery Recipe Style Guide.
 
 # Notes for Future Work:
