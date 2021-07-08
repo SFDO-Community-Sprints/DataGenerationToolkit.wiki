@@ -1,6 +1,6 @@
 July 7 2021, 2:00 ET / 11:00 PT
 
-Present:  Jung, Samantha (recording), Eileen, Jess, Rebecca, Cori, Paul, Andrew, Cassie
+Present:  Jung, Samantha (recording), Eileen, Jess, Rebecca, Cori, Paul, Andrew, Cassie, Junette
 Regrets: Michael B, Aaron, Patrick
 
 # Icebreaker:  
