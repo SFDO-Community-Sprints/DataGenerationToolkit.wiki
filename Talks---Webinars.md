@@ -1,4 +1,4 @@
-Over the course of this project the following people have contributed during sprints or during meetings.
+Over the course of the project, we have presented the following talks/webinars/events:
 
 | Talk Name             | Date                                                | Presenters                                         |Link                                       |
 | --------------------- | --------------------------------------------------- | -------------------------------------------------- | ---------------|
