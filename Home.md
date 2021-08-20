@@ -3,7 +3,7 @@ Welcome to the Salesforce Data Generation Toolkit wiki!
 <img src="https://raw.githubusercontent.com/SFDO-Community-Sprints/DataGenerationToolkit/master/Assets/DataGenerationLogoFinal051320.png" width="300" alt="Data Generation Toolkit Logo featuring Astro in a rain of data" style="float:right" >
 
 #Evergreen:
-1. [Talks/Webinars](/https://github.com/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Talks---Webinars)
+1. [Talks/Webinars](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Talks---Webinars)
 2. [Project contributors](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Contributors)
 
 # Sprint Notes: 
