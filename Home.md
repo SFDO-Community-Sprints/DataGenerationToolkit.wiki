@@ -1,12 +1,14 @@
-Welcome to the Salesforce Data Generation Toolkit wiki!
+# Welcome to the Salesforce Data Generation Toolkit wiki!
 
 <img src="https://raw.githubusercontent.com/SFDO-Community-Sprints/DataGenerationToolkit/master/Assets/DataGenerationLogoFinal051320.png" width="300" alt="Data Generation Toolkit Logo featuring Astro in a rain of data" style="float:right" >
 
-# Evergreen:
+***
+
+# Evergreen
 1. [Talks/Webinars](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Talks---Webinars)
 2. [Project contributors](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Contributors)
 
-# Sprint Notes: 
+# Sprint Notes
 
 1. [Fall 2019 Philadelphia Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Fall-2019-Philadelphia-Sprint-Notes) [UI Concepts](/SFDO-Community-Sprints/DataGenerationTool/wiki/Data-Generation-Tool-UI-UX-Ideas).
 1. [Spring 2020 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationTool/wiki/Spring-2020-Virtual-Sprint-Notes).
