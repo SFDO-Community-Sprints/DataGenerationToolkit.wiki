@@ -3,6 +3,7 @@ Over the course of the project, we have presented the following talks/webinars/e
 | Talk Name             | Date                                                | Presenters                                         |Link                                       |
 | --------------------- | --------------------------------------------------- | -------------------------------------------------- | ---------------|
 | Automation Hour: Seeding Sandboxes with Flow        |    9/17/2021         | Samantha                              |        |
-| Snowfakery Introduction        | 7/29/2021        | Junette and Paul             |        |
-| Snowfakery Introduction        | 7/9/2021         |   Junette and Paul           | [Recording](https://salesforce.zoom.us/rec/share/XYMKH9uQ7is5fPltrNOb9ccsnK_MsH-ffKomvi8bZ899sgeOMD5NbI_1rSaUW9lf.UARe6wmZEQ6kIi_6)      |
+| Snowfakery Introduction        | 7/29/2021        | Junette Tan and Paul Prescod            |        |
+| Snowfakery Introduction - AMER        | 7/9/2021         |   Junette Tan and Paul Prescod           | [Recording TBA](tba)      |
+| Snowfakery Training - EMEA        | 8/24/2021         |   Myrthe Moring           | [Recording TBA](tba)      |
 
