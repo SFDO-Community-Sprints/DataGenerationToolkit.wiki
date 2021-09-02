@@ -45,7 +45,7 @@ Go around: share something data gen-y
 
 # upcoming Open Source Commons Events
 - Sprint AMER Oct 20-21 (save the date!)
-- Show and Tell talk Oct 29 @ 9 am Pacific / 12 Eastern (30 mins to describe project, aim for evergreen content)
+- Show and Tell talk Sept 29 @ 9 am Pacific / 12 Eastern (30 mins to describe project, aim for evergreen content)
 
 # Celebrate:
 - Thanks to Medium article, Frontier Scale Team has assigned a Product Manager to Snowfakery
