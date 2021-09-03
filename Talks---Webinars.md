@@ -2,8 +2,7 @@ Over the course of the project, we have presented the following talks/webinars/e
 
 | Talk Name             | Date                                                | Presenters                                         |Link                                       |
 | --------------------- | --------------------------------------------------- | -------------------------------------------------- | ---------------|
-|Virtual Social Connect | 2020-04-14 | Paul | https://trailblazercommunitygroups.com/events/details/salesforce-new-delhi-in-nonprofit-group-presents-virtual-social-connect-2020-04-14/ |
-
+|Virtual Social Connect | 2020-04-14  |  Paul Prescod. |  https://trailblazercommunitygroups.com/events/details/salesforce-new-delhi-in-nonprofit-group-presents-virtual-social-connect-2020-04-14/ |
 | Automation Hour: Seeding Sandboxes with Flow        |    2021-09-17         | Samantha                              |        |
 | Snowfakery 101        | 2021-07-09         |   Junette Tan and Paul Prescod           | [Recording](https://salesforce.vidyard.com/watch/7ReWEHPUtRQb4RaSTJuR6i)      |
 | Power of Snowfakery & Einstein Discovery        | 2021-8-24         |   Myrthe Moring           | [Recording](https://salesforce.vidyard.com/watch/XMKYXcfp9QEMUsV8MuSHph)      |
