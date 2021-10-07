@@ -41,5 +41,5 @@ Steps look something like this:
 ## Follow ups
 - publicize that we would love a QA presence at the next AMER sprint
 - Jung can update scenario in testing protocol doc
-- Add comments to Jung's ticket 
+- Add comments to Jung's [ticket](https://github.com/SFDO-Community-Sprints/Snowfakery-Recipe-Templates/issues/22) 
 - register for AMER sprint:  https://trailhead.salesforce.com/trailblazer-community/feed/0D54S00000ChBdaSAF
