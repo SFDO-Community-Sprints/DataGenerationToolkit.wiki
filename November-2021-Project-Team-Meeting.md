@@ -15,9 +15,30 @@ Refer to Sprint Wiki Notes page... which we forgot to take during the Sprint
 - Aaron and Allison volunteer for SE regional mtgs
 
 # Explaining CCI and Onboarding Volunteers
+- Eileen is working on flowcharts to visualize order of operations for Github contributions (based on the CCI Trailhead)
+- * Everyone kind of runs things differently
+- * Where does each task happen?  (Github, VS Code, Terminal, etc) 
+- * Swim lane diagram forthcoming via Slack
+- * Eileen has been posting incredible questions in the CumulusCI group in the Power of Us Hub
+- Jung made a video and shared in Slack for how to download all of the things that you need to make Snowfakery recipes on your computer and contribure them to the project- it is incredible!!!
+- We learned that beginners do really well with defining values for fields and making updates to existing recipes
+- We need more issues for recipes that need to be built
+- Recipe variations could be helpful (for example, making sure Households don't have only children in them)
+- Beginners have appreciated the benefit of screenshare and ability to watch and learn (with a more experienced person as an anchor)
+- This has benefited from the virtual sprint environment
+- Re-boarding (what about creating a punch list of updates to do before the sprint)
 
 # Recipe testing and improving
+- How much training is required to be able to read and run a recipe?
+- Testing was smoother and better.  Having a plan was definitely helpful
+- Still need to figure out how to deal with recipes that "assume" data in the Org.  Yes, there are good use cases for this, but it becomes impossible to test in a blank org
+- ^^ how are these designated?  unknown
+- Example: Membership Schema queries for product records that should exist in the org
+- In general, we recommend that the recipe creates all of its own requirements.  However, there are definitely examples where you want to lookup to existing Campaigns and GAUs - most relevant for Sandbox and Prod orgs, less so for Scratch org development.
+- When deciding record counts, use count inside of the recipe for skew (aka number of contacts PER household) or overall results (which you should do in the command line)
+- Argument prompts in recipes are inconsistent.
+- Idea for color-coded guide on what different parts of the command line argument and/or CCI task/flow mean
 
 # Sprints
-- APAC timezonesprint
-
+- APAC timezone
+- mini sprint?
