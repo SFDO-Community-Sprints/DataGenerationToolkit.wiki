@@ -1,5 +1,5 @@
 # Present:
-- Oops, Sam forgot to write everyone down.  We had 15 people, almost needed 2 Zoom screens on my small monitor!
+- Oops, Sam forgot to write everyone down.  We had 15 people, almost needed 2 Zoom screens on my smaller monitor!
 
 # Ice Breaker
 - How do you feel about winter socks?  any recommendations?  
