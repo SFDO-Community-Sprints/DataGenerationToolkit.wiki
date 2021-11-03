@@ -43,5 +43,12 @@ Refer to [Sprint Wiki Notes page](SFDO-Community-Sprints/DataGenerationToolkit/w
 
 # Sprints
 - APAC timezone
+Event Details:  [Register here](https://salesforce.zoom.us/meeting/register/tZEkce2tqDgjE9Y8T5XvOKQau3ebA7CJousd)
+Thursday November 18th: 9am - 3pm AEDT / 11am - 5pm NZDT
+(which is Wed Nov 17th: 2pm - 8pm PT / 5pm - 11pm ET for any AMER based attendees)
+
+Full agenda in the FAQ: bit.ly/APACSprintFAQ
+
+
 - volunteers: John, Eileen, Paul, Sam, Cassie (non snowfakery things)
 - mini sprint?  maybe for working on improving Faker providers
