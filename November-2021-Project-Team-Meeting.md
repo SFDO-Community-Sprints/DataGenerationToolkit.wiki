@@ -1,9 +1,11 @@
 # Present:
+- Oops, Sam forgot to write everyone down.  We had 15 people, almost needed 2 Zoom screens on my small monitor!
 
 # Ice Breaker
+- How do you feel about winter socks?  any recommendations?  
 
 # Sprint Report Back
-Refer to Sprint Wiki Notes page... which we forgot to take during the Sprint
+Refer to [Sprint Wiki Notes page](SFDO-Community-Sprints/DataGenerationToolkit/wiki/October-AMER-Virtual-Sprint)... which we forgot to take during the Sprint, but better late than never
 
 # Meeting in a box - how is the community responding?
 - So far: DC and Seattle/Bellingham
@@ -21,7 +23,7 @@ Refer to Sprint Wiki Notes page... which we forgot to take during the Sprint
 - * Swim lane diagram forthcoming via Slack
 - * Eileen has been posting incredible questions in the CumulusCI group in the Power of Us Hub
 - Jung made a video and shared in Slack for how to download all of the things that you need to make Snowfakery recipes on your computer and contribure them to the project- it is incredible!!!
-- We learned that beginners do really well with defining values for fields and making updates to existing recipes
+- We are establishing that beginners do really well with defining values for fields and making updates to existing recipes
 - We need more issues for recipes that need to be built
 - Recipe variations could be helpful (for example, making sure Households don't have only children in them)
 - Beginners have appreciated the benefit of screenshare and ability to watch and learn (with a more experienced person as an anchor)
