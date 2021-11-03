@@ -41,4 +41,5 @@ Refer to Sprint Wiki Notes page... which we forgot to take during the Sprint
 
 # Sprints
 - APAC timezone
-- mini sprint?
+- volunteers: John, Eileen, Paul, Sam, Cassie (non snowfakery things)
+- mini sprint?  maybe for working on improving Faker providers
