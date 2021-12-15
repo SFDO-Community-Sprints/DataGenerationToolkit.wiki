@@ -1,5 +1,7 @@
-Over the course of the project, we have presented the following talks/webinars/events:
+Over the course of the project, we have published the following pieces
 
-| Name             | Date                               | Contributors                       | Link          | 
+(please add in reverse chronological order, so the newest publications are at the top)
+
+| Name + Description            | Date                               | Contributors                       | Link          | 
 | --------------------- | ---------------------------------- | ---------------------------------- | --------------|
-|Virtual Social Connect | 2020-04-14       |  Paul Prescod |  [Recording](https://trailblazercommunitygroups.com/events/details/salesforce-new-delhi-in-nonprofit-group-presents-virtual-social-connect-2020-04-14/) |  
+|How I Solved This: Populating Sandboxes with Flow - blog post on Salesforce Admins blog | 2020-04-20       |  Samantha Shain |  [Link](https://admin.salesforce.com/blog/2021/how-i-solved-this-populating-sandboxes-with-flow) |  
