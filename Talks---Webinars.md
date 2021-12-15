@@ -4,6 +4,7 @@ Over the course of the project, we have presented the following talks/webinars/e
 | --------------------- | ---------------------------------- | ---------------------------------- | --------------|----------------------------------|
 |Virtual Social Connect | 2020-04-14       |  Paul Prescod |  [Recording](https://trailblazercommunitygroups.com/events/details/salesforce-new-delhi-in-nonprofit-group-presents-virtual-social-connect-2020-04-14/) |  |
 | Automation Hour: Seeding Sandboxes with Flow        |    2021-09-17         | Samantha                              |   [Recording](https://register.gotowebinar.com/register/7310413534027776267)     | 80+ |
+| Snowfakery 101        | 2021-07-29         |   Junette Tan and Paul Prescod           |      |  |
 | Snowfakery 101        | 2021-07-09         |   Junette Tan and Paul Prescod           | [Recording](https://salesforce.vidyard.com/watch/7ReWEHPUtRQb4RaSTJuR6i)| 43 |(https://salesforce.vidyard.com/watch/7ReWEHPUtRQb4RaSTJuR6i)      |  |
 | Power of Snowfakery & Einstein Discovery        | 2021-8-24         |   Myrthe Moring           | [Recording](https://salesforce.vidyard.com/watch/XMKYXcfp9QEMUsV8MuSHph)| 28 |(https://salesforce.vidyard.com/watch/XMKYXcfp9QEMUsV8MuSHph)      |  |
 |DC Nonprofit Group: How to generate test data for your sandboxes | 2021-09-08      | Cassie Supilowski| [Slides](https://docs.google.com/presentation/d/1asz-PP0f1iIgM426AhXhlQt_CSPSq0wVNlOrQb_p_cg) | 20+ |
