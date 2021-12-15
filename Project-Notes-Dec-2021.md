@@ -1,7 +1,11 @@
 Present:
 
 # 2021 Celebration
+https://docs.google.com/presentation/d/11dYRieLdO9leBBl_zI-i2dU0SLPANZiv2F0ECj6MCts/edit?usp=sharing
+
 # APAC sprint report back
+https://github.com/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Sprint-Notes---November-2021-APAC
+
 # Faker Providers
 - independent projects, will have issues that live in their own repos
 - likely to get some traction from contributors outside of Snowfakery community
