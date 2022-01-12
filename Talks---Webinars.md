@@ -13,4 +13,4 @@ Over the course of the project, we have presented the following talks/webinars/e
 |Tampa Nonprofit Group: Data Generation - Using Sandboxes with Usable Data | 2021-11-09     | Cassie Supilowski| [Slides](bit.ly/tampasandboxes) | 6 |
 |Twin Cities Nonprofit Group: Data Generation Toolkit | 2021-11-17     | Cassie Supilowski| [Recording](https://vimeo.com/647076564) | 20  |
 |Atlanta Nonprofit Group: Data Generation Toolkit | 2021-12-07     | Cassie Supilowski| [RSVP](https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-nonprofit-user-group-atlanta-united-states-presents-data-friendly-sandboxes-urban-legend-or-a-quick-win/)  | 15  |
-|San Francisco Nonprofit Group: Creating Data Friendly Sandboxes | 2022-1-12     | Cassie Supilowski| [RSVP](https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-nonprofit-user-group-san-francisco-united-states-presents-creating-data-friendly-sandboxes/)  |   |
+|San Francisco Nonprofit Group: Creating Data Friendly Sandboxes | 2022-1-12     | Cassie Supilowski| Recording Coming Soon  | 35  |
