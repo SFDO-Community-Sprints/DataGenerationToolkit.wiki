@@ -14,3 +14,4 @@ Over the course of the project, we have presented the following talks/webinars/e
 |Twin Cities Nonprofit Group: Data Generation Toolkit | 2021-11-17     | Cassie Supilowski| [Recording](https://vimeo.com/647076564) | 20  |
 |Atlanta Nonprofit Group: Data Generation Toolkit | 2021-12-07     | Cassie Supilowski| [Slides](bit.ly/atlantasandboxes)  | 15  |
 |San Francisco Nonprofit Group: Creating Data Friendly Sandboxes | 2022-1-12     | Cassie Supilowski| Recording Coming Soon  | 35  |
+|UPCOMING Northeast Dreamin': Data Friendly Sandboxes: Urban Legend or Quick Win? | 2022-4-28     | Cassie Supilowski + Jung Mun|  [Register](https://northeastdreamin.com/register/) |   |
