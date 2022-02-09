@@ -1,5 +1,5 @@
 # Present: 
-Samantha Shain (notes), Cassie Supilowski, Eileen Knapp, Charles Thompson, Alissa Edwards, Cori O'Brien, Paul Prescod, Aaron Crosman, Junette Tan, Allison Letts
+Samantha Shain (notes), Cassie Supilowski, Eileen Knapp, Charles Thompson, Alissa Edwards, Cori O'Brien, Paul Prescod, Aaron Crosman, Junette Tan, Allison Letts, Jung Mun
 
 # Ice breaker: goal or aspiration (personal or professional)
 
@@ -17,8 +17,8 @@ Samantha Shain (notes), Cassie Supilowski, Eileen Knapp, Charles Thompson, Aliss
 - "update" feature to allow you to pull down data and update records
 - Snowfakery 3.0 - eta Feb 24
 - Snowfakery now includes JSON schema
-- Backwards compatibility - in Snowfakery 3.0, dates will be stored as "date objects" and not "strings" - this will impact the outputs of formulas in {} brackets.  This may impact recipes but most recipes probably don't use this feature anyway.
-- Paul has been working on this since Summer in the NW hemisphere
+- Backwards compatibility - in Snowfakery 3.0, dates will be internally stored as "date objects" and not "strings" - this will impact the outputs of formulas in ${{}} brackets.  This may impact a few recipes but the vast majority of recipes won't change.
+- Paul has been working on this since "summer" in the NW hemisphere
 - back burner - ability to use VS code to return fields and metadata for a specific SF org
 
 # Mini sprint:
@@ -32,3 +32,5 @@ Samantha Shain (notes), Cassie Supilowski, Eileen Knapp, Charles Thompson, Aliss
 
 # Useful projects to work on
 - Snowfakery demo videos (Jung working on this)
+
+We contributed 44 pieces of community resources last year (2021!)
