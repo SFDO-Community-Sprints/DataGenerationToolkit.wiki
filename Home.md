@@ -6,17 +6,20 @@
 
 # Evergreen
 1. [Talks/Webinars](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Talks---Webinars)
-2. [Project contributors](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Contributors)
+1. [Project contributors](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Contributors)
+1. Project Onboarding
+1. Monthly Onboarding Refresher
 
 # Sprint Notes
-
-1. [Fall 2019 Philadelphia Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Fall-2019-Philadelphia-Sprint-Notes) [UI Concepts](/SFDO-Community-Sprints/DataGenerationTool/wiki/Data-Generation-Tool-UI-UX-Ideas).
-1. [Spring 2020 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationTool/wiki/Spring-2020-Virtual-Sprint-Notes).
-1. [Fall 2020 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Fall-2020-Virtual-Sprint).
-1. [February 2021 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/February-2021-Virtual-Sprint-Accomplishments).
-1. [June 2021 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/June-2021-Virtual-Sprint).
-1. [October 2021 AMER Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/October-AMER-Virtual-Sprint).
 1. [Nov 2021 APAC Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Sprint-Notes---November-2021-APAC).
+1. [October 2021 AMER Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/October-AMER-Virtual-Sprint).
+1. [June 2021 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/June-2021-Virtual-Sprint).
+1. [February 2021 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/February-2021-Virtual-Sprint-Accomplishments).
+1. [Fall 2020 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Fall-2020-Virtual-Sprint).
+1. [Spring 2020 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationTool/wiki/Spring-2020-Virtual-Sprint-Notes).
+1. [Fall 2019 Philadelphia Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Fall-2019-Philadelphia-Sprint-Notes) 
+1. [UI Concepts](/SFDO-Community-Sprints/DataGenerationTool/wiki/Data-Generation-Tool-UI-UX-Ideas).
+
 
 # Project Meeting Notes
 
