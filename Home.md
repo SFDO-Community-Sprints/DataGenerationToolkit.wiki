@@ -11,6 +11,7 @@
 1. Monthly Onboarding Refresher
 
 # Sprint Notes
+_reverse chronological order, most recent at top_
 1. [Nov 2021 APAC Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Sprint-Notes---November-2021-APAC).
 1. [October 2021 AMER Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/October-AMER-Virtual-Sprint).
 1. [June 2021 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/June-2021-Virtual-Sprint).
@@ -22,7 +23,7 @@
 
 
 # Project Meeting Notes
-
+_reverse chronological order, most recent at top_
 1. [February 2022](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Meeting-Notes---Feb-2022)
 1. [December 2021](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Notes-Dec-2021)
 1. [November 2021](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/November-2021-Project-Team-Meeting)
