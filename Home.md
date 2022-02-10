@@ -8,7 +8,7 @@
 1. [Talks/Webinars](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Talks---Webinars)
 1. [Project contributors](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Contributors)
 1. [Project Onboarding](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Onboarding)
-1. Monthly Onboarding Refresher
+1. [Monthly Maintenance Tasks for Volunteers](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Monthly-maintenance-tasks-for-Data-Gen-Toolkit-volunteers)
 
 # Sprint Notes
 _reverse chronological order, most recent at top_
