@@ -7,7 +7,7 @@
 # Evergreen
 1. [Talks/Webinars](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Talks---Webinars)
 1. [Project contributors](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Contributors)
-1. Project Onboarding
+1. [Project Onboarding](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Onboarding)
 1. Monthly Onboarding Refresher
 
 # Sprint Notes
