@@ -12,6 +12,7 @@ Over the course of the project, we have presented the following talks/webinars/e
 |Bellingham & Seattle Nonprofit Groups: Data friendly Sandboxes: Urban Legend or Quick Win? | 2021-10-19       | Cassie Supilowski| [Slides](https://docs.google.com/presentation/d/1RFQqfGZy44WSGNm8-uLPoeovHvkvYZIOLIoXDXEeZIQ) |  10 |
 |Tampa Nonprofit Group: Data Generation - Using Sandboxes with Usable Data | 2021-11-09     | Cassie Supilowski| [Slides](bit.ly/tampasandboxes) | 6 |
 |Twin Cities Nonprofit Group: Data Generation Toolkit | 2021-11-17     | Cassie Supilowski| [Recording](https://vimeo.com/647076564) | 20  |
+|Snowfakery Lighting Talk, Plone Conference| 2021-10 | David Glick | [Link](https://maurits.vanrees.org/weblog/archive/2021/10/lightning-talks-wednesday) |
 |Atlanta Nonprofit Group: Data Generation Toolkit | 2021-12-07     | Cassie Supilowski| [Slides](bit.ly/atlantasandboxes)  | 15  |
 |San Francisco Nonprofit Group: Creating Data Friendly Sandboxes | 2022-1-12     | Cassie Supilowski| Recording Coming Soon  | 35  |
 |UPCOMING Northeast Dreamin': Data Friendly Sandboxes: Urban Legend or Quick Win? | 2022-4-28     | Cassie Supilowski + Jung Mun|  [Register](https://northeastdreamin.com/register/) |   |
