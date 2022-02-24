@@ -20,6 +20,7 @@ _these will take some time and you might need some support if you are not famili
 * Review open issues in both of our Github repositories.  you are welcome to 
 * First three modules of [this Trailhead](https://trailhead.salesforce.com/en/content/learn/trails/set-up-your-workspace-and-install-developer-tools)
 * All of this [trail](https://trailhead.salesforce.com/en/content/learn/trails/build-applications-with-cumulusci)
+* If you are working on Recipes, come to the sprint with a Scratch Org or Sandbox with NPSP installed
 
 # Agenda for Sprint
 * Why Data Generation Toolkit?
