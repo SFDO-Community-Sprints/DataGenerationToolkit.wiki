@@ -3,8 +3,8 @@ _New volunteers, we're so glad you're here!_
 
 # Some things you might like to know
 * We have two Github repositories.
-* * The repo you are in NOW is focused on documentation and project management
-* * For contributors in the Recipes workstream, go to [their repo](https://github.com/SFDO-Community-Sprints/Snowfakery-Recipe-Templates)
+  * The repo you are in NOW is focused on documentation and project management
+  * For contributors in the Recipes workstream, go to [their repo](https://github.com/SFDO-Community-Sprints/Snowfakery-Recipe-Templates)
 * We have monthly meetings to maintain progress on the larger goals for Data Generation Toolkit
 
 # What to expect during a sprint/mini sprint
@@ -17,6 +17,7 @@ _New volunteers, we're so glad you're here!_
 
 # Some prep you can do on your own
 _these will take some time and you might need some support if you are not familiar with Developer tools.  Project members are available to help you_
+* Review open issues in both of our Github repositories.  you are welcome to 
 * First three modules of [this Trailhead](https://trailhead.salesforce.com/en/content/learn/trails/set-up-your-workspace-and-install-developer-tools)
 * All of this [trail](https://trailhead.salesforce.com/en/content/learn/trails/build-applications-with-cumulusci)
 
@@ -32,5 +33,5 @@ _these will take some time and you might need some support if you are not famili
 * Why Data Generation Toolkit?  (Eileen?)
 * Ice breaker (Sam)
 * Workstreams and how to find Issues in Github. (Allison)
-* Prereqs for each workstream (Allison / 
+* Prereqs for each workstream (Allison / Sam)
 * Q&A
