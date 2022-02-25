@@ -12,7 +12,7 @@
 (`cci version` tells you Python version also)
 * Check to see if a Devhub is enabled
 `sfdx force:org:list`
-* Create a DEV scratch org in advance
+* Create a DEV scratch org in advance (remember you must do this from a project repo that is already initialized for use with CumulusCI, not from the Snowfakery-Recipe-Templates repo!)
 `cci flow run dev_org --org dev`
 
 # In Github Desktop (or your tool of choice):
