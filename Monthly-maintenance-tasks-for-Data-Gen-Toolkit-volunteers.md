@@ -17,4 +17,4 @@
 
 # In Github Desktop (or your tool of choice):
 * Pull latest Datagen Repo
-* Pull latest Snowfakery Repo
+* Pull latest Snowfakery-Recipe-Templates Repo
