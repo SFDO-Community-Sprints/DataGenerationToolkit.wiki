@@ -16,5 +16,5 @@
 `cci flow run dev_org --org dev`
 
 # In Github Desktop (or your tool of choice):
-* Pull latest Datagen Repo
+* Pull latest DataGenerationToolkit Repo
 * Pull latest Snowfakery-Recipe-Templates Repo
