@@ -36,3 +36,4 @@ _these will take some time and you might need some support if you are not famili
 * Workstreams and how to find Issues in Github. (Allison)
 * Prereqs for each workstream (Allison / Sam)
 * Q&A
+* [slide deck](https://docs.google.com/presentation/d/1qrxc8McrtYAScWdqomMe-xYalgfQ1wVZUI34a8gckAI/edit#slide=id.g11703eb6e3e_0_791)
