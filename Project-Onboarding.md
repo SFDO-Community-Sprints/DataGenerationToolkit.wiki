@@ -21,6 +21,8 @@ _these will take some time and you might need some support if you are not famili
 * First three modules of [this Trailhead](https://trailhead.salesforce.com/en/content/learn/trails/set-up-your-workspace-and-install-developer-tools)
 * All of this [trail](https://trailhead.salesforce.com/en/content/learn/trails/build-applications-with-cumulusci)
 * If you are working on Recipes, come to the sprint with a Scratch Org or Sandbox with NPSP installed
+  * Please do NOT use a Production environment during the sprint!
+  * If you do not know how to create a scratch org, a great alternative for getting started is using a Trailhead playground with NPSP installed.  Follow instructions [here](https://trailhead.salesforce.com/en/content/learn/projects/install-nonprofit-success-pack-into-a-trailhead-playground/install-npsp-into-a-trailhead-playground)
 
 # Agenda for Sprint
 * Why Data Generation Toolkit?
