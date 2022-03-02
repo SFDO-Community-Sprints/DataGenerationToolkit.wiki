@@ -25,7 +25,7 @@ _these will take some time and you might need some support if you are not famili
   * If you do not know how to create a scratch org, a great alternative for getting started is using a Trailhead playground with NPSP installed.  Follow instructions [here](https://trailhead.salesforce.com/en/content/learn/projects/install-nonprofit-success-pack-into-a-trailhead-playground/install-npsp-into-a-trailhead-playground)
   * Scratch org commands
     * EDA: `cci flow run eda:trial_org --org dev --default` 
-    * NPSP: `cci flow run npsp:install_prod --org dev --default` OR clone the recipe templates repo and then `cci flow run npsp_scratch`
+    * NPSP: `cci flow run npsp:install_prod --org dev --default` OR clone the recipe templates repo and then `cci flow run npsp_scratch --org dev --default`
 
 # Agenda for Sprint
 * Why Data Generation Toolkit?
