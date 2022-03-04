@@ -14,6 +14,10 @@
 `sfdx force:org:list`
 * Create a DEV scratch org in advance (remember you must do this from a project repo that is already initialized for use with CumulusCI, not from the Snowfakery-Recipe-Templates repo!)
 `cci flow run dev_org --org dev`
+  * Scratch org commands
+    * EDA: `cci flow run eda:trial_org --org dev --default` 
+    * NPSP: `cci flow run npsp:install_prod --org dev` OR clone the recipe templates repo and then `cci flow run npsp_scratch --org dev`
+
 
 # In Github Desktop (or your tool of choice):
 * Pull latest DataGenerationToolkit Repo
