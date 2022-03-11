@@ -13,6 +13,7 @@
 
 # Sprint Notes
 _reverse chronological order, most recent at top_
+1. [March 2022 Mini Sprint](https://github.com/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Mini-Sprint-Notes-March-2022)
 1. [Nov 2021 APAC Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Sprint-Notes---November-2021-APAC).
 1. [October 2021 AMER Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/October-AMER-Virtual-Sprint).
 1. [June 2021 Virtual Sprint](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/June-2021-Virtual-Sprint).
