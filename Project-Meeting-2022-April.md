@@ -6,12 +6,9 @@ April 6, 3 PM ET AMER
 
 # Present
 
-# Snowfakery Training Debrief
+# Snowfakery Training Debrief (Junette)
 
-# Snowfakery working session 4/14 1:30-3:30 PM ET AMER
-- BYO project or claim an issue
-- BYO buddy
-- Limited support available (synchronous)
+# Snowfakery updates (Paul)
 
 # Next Full Community Sprint!  May 4-5
 - attendees
@@ -22,3 +19,9 @@ April 6, 3 PM ET AMER
 - vols for beginner Snowfakery room
 
 # collecting emails from project participants?
+
+# Snowfakery working session
+- 4/14 1:30-3:30 PM ET AMER
+- BYO project or claim an issue
+- BYO buddy
+- Limited support available (synchronous)
