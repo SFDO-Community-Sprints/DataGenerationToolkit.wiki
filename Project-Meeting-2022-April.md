@@ -25,11 +25,11 @@ Patrick M, Samantha S (recording), Junette T, Jennifer C, Eileen K, Cori O, Jess
 - first time doing a webinar
 
 # Snowfakery updates (Paul)
-- ability to update records
-- upsert functionality is coming soon
-- Snowfakery is handling decimals slightly differently (ie longitude and latitude) - talk to Paul if you need to learn more about this
+- Snowfakery 3.0 introduced ability to update records
+- upsert functionality is coming soon (safe harbor)
+- Snowfakery now handles decimals better (ie longitude and latitude) - talk to Paul if you need to learn more about this
 - random references to nicknames (FAQ!!!)
-- you can traverse object relationships unless you are using random reference.  Soon this will work for random references too (safe harbor)
+- in the past, you can traverse object relationships unless you are using random reference. Soon this will work for random references too (safe harbor)
 
 # Next Full Community Sprint!  May 4-5
 _we need to be able to set some general parameters for what we hope to achieve_
