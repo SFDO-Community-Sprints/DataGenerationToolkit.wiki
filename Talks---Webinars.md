@@ -16,5 +16,5 @@ Over the course of the project, we have presented the following talks/webinars/e
 |Atlanta Nonprofit Group: Data Generation Toolkit | 2021-12-07     | Cassie Supilowski| [Slides](bit.ly/atlantasandboxes)  | 15  |
 |DEVELOPING A DSL IN PYTHON: SNOWFAKERY IS A DSL FOR LARGE VOLUME DATA SYNTHESIS | 2021 | Paul Prescod | [Link](https://us.pycon.org/2021/schedule/presentation/47/) |
 |San Francisco Nonprofit Group: Creating Data Friendly Sandboxes | 2022-1-12     | Cassie Supilowski| Recording Coming Soon  | 35  |
-|Learn More About Snowfakery | 2022-4-06     | Junette Tan|  Recording Coming Soon |  Registered: 401 / Attended 177 (45%) / CSAT TBA |
+|Learn More About Snowfakery | 2022-4-06     | Junette Tan|  [Recording] (https://salesforce.vidyard.com/watch/AZFfSTtod3QZbsugJ53Gx8?chapter=3) |  Registered: 401 / Attended 177 (45%) / CSAT TBA |
 |UPCOMING Northeast Dreamin': Data Friendly Sandboxes: Urban Legend or Quick Win? | 2022-4-28     | Cassie Supilowski + Jung Mun|  [Register](https://northeastdreamin.com/register/) |   |
