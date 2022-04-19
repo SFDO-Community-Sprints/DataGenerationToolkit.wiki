@@ -15,7 +15,7 @@ Over the course of the project, we have presented the following talks/webinars/e
 |Snowfakery Lighting Talk, Plone Conference| 2021-10 | David Glick | [Link](https://maurits.vanrees.org/weblog/archive/2021/10/lightning-talks-wednesday) |
 |Atlanta Nonprofit Group: Data Generation Toolkit | 2021-12-07     | Cassie Supilowski| [Slides](bit.ly/atlantasandboxes)  | 15  |
 |DEVELOPING A DSL IN PYTHON: SNOWFAKERY IS A DSL FOR LARGE VOLUME DATA SYNTHESIS | 2021 | Paul Prescod | [Link](https://us.pycon.org/2021/schedule/presentation/47/) |
-|San Francisco Nonprofit Group: Creating Data Friendly Sandboxes | 2022-1-12     | Cassie Supilowski| Recording Coming Soon  | 35  |
+|San Francisco Nonprofit Group: Creating Data Friendly Sandboxes | 2022-1-12     | Cassie Supilowski| [Recording](https://youtu.be/tfOQPIxFb1s)  | 35  |
 |Learn More About Snowfakery | 2022-4-06     | Junette Tan|  [Recording](https://salesforce.vidyard.com/watch/AZFfSTtod3QZbsugJ53Gx8?chapter=3) |  Registered: 401 / Attended 177 (45%) / CSAT TBA |
 |Supportive Open Source Projects | 2022-04-19 | Aaron Crosman | [Link](https://spinningcode.org/2022/04/supportive-open-source-projects/) | |
 |Salesforce Developer Podcast Episode 119: Open Source and Data Generation with Aaron Crosman| 2022-4-19 | Aaron Crosman | [Listen](https://developer.salesforce.com/podcast/2022/04/episode-119-open-source-and-data-generation-with-aaron-crosman) | |
