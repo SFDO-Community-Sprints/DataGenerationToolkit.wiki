@@ -19,4 +19,4 @@ Over the course of the project, we have presented the following talks/webinars/e
 |Learn More About Snowfakery | 2022-4-06     | Junette Tan|  [Recording](https://salesforce.vidyard.com/watch/AZFfSTtod3QZbsugJ53Gx8?chapter=3) |  Registered: 401 / Attended 177 (45%) / CSAT TBA |
 |Supportive Open Source Projects | 2022-04-19 | Aaron Crosman | [Link](https://spinningcode.org/2022/04/supportive-open-source-projects/) | |
 |Salesforce Developer Podcast Episode 119: Open Source and Data Generation with Aaron Crosman| 2022-4-19 | Aaron Crosman | [Listen](https://developer.salesforce.com/podcast/2022/04/episode-119-open-source-and-data-generation-with-aaron-crosman) | |
-|UPCOMING Northeast Dreamin': Data Friendly Sandboxes: Urban Legend or Quick Win? | 2022-4-29 | Cassie Supilowski + Jung Mun |  [Slides](https://bit.ly/NEDsanboxes) | Registered: 32 / Attended ?? (??%) |
+|UPCOMING Northeast Dreamin': Data Friendly Sandboxes: Urban Legend or Quick Win? | 2022-4-29 | Cassie Supilowski + Jung Mun |  [Slides](https://bit.ly/NEDsandboxes) | Registered: 32 / Attended ?? (??%) |
