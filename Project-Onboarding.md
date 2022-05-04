@@ -27,18 +27,5 @@ _these will take some time and you might need some support if you are not famili
     * EDA: `cci flow run eda:trial_org --org dev --default` 
     * NPSP: `cci flow run npsp:install_prod --org dev` OR clone the recipe templates repo and then `cci flow run npsp_scratch --org dev`
 
-# Agenda for Sprint
-* Why Data Generation Toolkit?
-* Ice breaker
-* Introduce SFDC staff and how they support the project
-* Workstreams for the day --> breakout rooms
-* Here is the schedule for the day
-* Join Snowfakery Recipe Writers slack channel for support
-
-# Agenda for Training
-* Why Data Generation Toolkit?  (Eileen?)
-* Ice breaker (Sam)
-* Workstreams and how to find Issues in Github. (Allison)
-* Prereqs for each workstream (Allison / Sam)
-* Q&A
-* [slide deck](https://docs.google.com/presentation/d/1qrxc8McrtYAScWdqomMe-xYalgfQ1wVZUI34a8gckAI/edit#slide=id.g11703eb6e3e_0_791)
+# Support
+* Join Snowfakery Recipe Writers slack channel for support - project leaders are monitoring this channel and we can help!
