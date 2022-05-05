@@ -6,14 +6,14 @@
 * Pull latest Snowfakery-Recipe-Templates Repo
 
 # In Visual Studio Code (VS Code)
-* Verify your version of SFDX
+* Check your version of SFDX
 `sfdx version`
-* Verify your version of pipx
+* Check if you have Python version >= 3.9
+(`cci version` tells you Python version also)
+* (Windows only) Check your version of pipx
 `pipx --version`
 * Check if you have latest CumulusCI
 `cci version`
-* Check if you have Python version >= 3.9
-(`cci version` tells you Python version also)
 * Check to see if a Devhub is enabled
 `sfdx force:org:list`
 
