@@ -31,3 +31,4 @@ Over the course of this project the following people have contributed during spr
 | Junette Tan        | [jtan-trac](https://github.com/jtan-trac)   | Virtual Feb. 2021                                  |
 | Tyler Woebkenberg     | [tylerw-sfdc](https://github.com/tylerw-sfdc)       | Virtual Mar. 2020                                  |
 | Aaron Winters         | [aaronwinters](https://github.com/aaronwinters)     | Virtual Feb. 2021                                  |
+| Krishna Vegiraju      | [krisvarma] (https://github.com/krisvarma)          | Virtual May. 2022                                  |
