@@ -27,6 +27,7 @@ _reverse chronological order, most recent at top_
 
 # Project Meeting Notes
 _reverse chronological order, most recent at top_
+1. [June 2022](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Team-Meeting---June-2022)
 1. [April 2022](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Meeting-2022-April)
 1. [March 2022](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/March-2022-Project-Meeting)
 1. [February 2022](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Meeting-Notes---February-2022)
