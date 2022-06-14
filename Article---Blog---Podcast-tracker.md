@@ -4,7 +4,7 @@ Over the course of the project, we have published the following pieces
 
 | Name + Description            | Date                               | Contributors                       | Link          | 
 | --------------------- | ---------------------------------- | ---------------------------------- | --------------|
-| Data Generation Recipe for Student Success Hub | 2022-06-13 | Aaron Wintrers | [Link](https://aaronwinters.com/data-generation-recipe-for-student-success-hub/)
+| Data Generation Recipe for Student Success Hub | 2022-06-13 | Aaron Winters | [Link](https://aaronwinters.com/data-generation-recipe-for-student-success-hub/)
 | Episode 119: Open Source and Data Generation with Aaron Crosman | 2022-04-12 | Aaron Crosman | [Link](https://developer.salesforce.com/podcast/2022/04/episode-119-open-source-and-data-generation-with-aaron-crosman)
 | How to Prepare and Design Effective Test Data for Performance Testing (Salesforce Admins) | 2022-02-14 | Chaitanya Innamuri | [Link](https://admin.salesforce.com/blog/2022/how-to-prepare-and-design-effective-test-data-for-performance-testing)
 |Snowfakery Progress (Sam's personal blog) | 2022-02-14 | Samantha Shain | [Link](https://thedataarealright.blog/2022/02/14/snowfakery-progress/) 
