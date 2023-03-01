@@ -18,8 +18,8 @@ _New volunteers, we're so glad you're here!_
 # Some prep you can do on your own
 _these will take some time and you might need some support if you are not familiar with Developer tools.  Project members are available to help you_
 * Review open issues in both of our Github repositories.  you are welcome to 
-* First three modules of [this Trailhead](https://trailhead.salesforce.com/en/content/learn/trails/set-up-your-workspace-and-install-developer-tools)
-* All of this [trail](https://trailhead.salesforce.com/en/content/learn/trails/build-applications-with-cumulusci)
+* All of this Trail [Build Applications with CumulusCI](https://trailhead.salesforce.com/en/content/learn/trails/build-applications-with-cumulusci)
+* First three modules of this Trail [Set Up Your Workspace and Install Developer Tools](https://trailhead.salesforce.com/en/content/learn/trails/set-up-your-workspace-and-install-developer-tools)
 * If you are working on Recipes, come to the sprint with a Scratch Org or Sandbox with NPSP installed
   * Please do NOT use a Production environment during the sprint!
   * If you do not know how to create a scratch org, a great alternative for getting started is using a Trailhead playground with NPSP installed.  Follow instructions [here](https://trailhead.salesforce.com/en/content/learn/projects/install-nonprofit-success-pack-into-a-trailhead-playground/install-npsp-into-a-trailhead-playground)
