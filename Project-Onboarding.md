@@ -1,12 +1,6 @@
 # Welcome to Data Generation Toolkit!
 _New volunteers, we're so glad you're here!_
 
-# Some things you might like to know
-* We have two Github repositories.
-  * The repo you are in NOW is focused on documentation and project management
-  * For contributors in the Recipes workstream, go to [their repo](https://github.com/SFDO-Community-Sprints/Snowfakery-Recipe-Templates)
-* We have monthly meetings to maintain progress on the larger goals for Data Generation Toolkit
-
 # What to expect during a sprint/mini sprint
 * Pair programming or heads-down writing mixed with occasional big picture brainstorming
 * Zoom rooms on top of zoom rooms
@@ -14,6 +8,12 @@ _New volunteers, we're so glad you're here!_
 * Take breaks (ok to join a work call if needed)
 * We encourage you to keep video on (if you are comfortable doing so)
 * Sense of accomplishment for making PRs against Issues !!!
+
+# Some organizational things to know
+* We, the Data Generation Toolkit project, have two Github repositories:
+  * The repo you are in NOW is focused on documentation and project management
+  * For contributors in the Recipes workstream, go to [the Snowfakery recipes repo](https://github.com/SFDO-Community-Sprints/Snowfakery-Recipe-Templates)
+* Besides Sprints, we have monthly meetings to maintain progress on the larger goals for Data Generation Toolkit
 
 # Some prep you can do on your own
 _these will take some time and you might need some support if you are not familiar with Developer tools.  Project members are available to help you_
