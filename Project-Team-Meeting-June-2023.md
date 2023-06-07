@@ -15,10 +15,10 @@ The main topic of discussion was reviewing Goals List started last meeting.
 
 ## Goal: Update outdated documentation
 * Update outdated documentation 
-* * in our project Wiki, Python version has been updated to say version 3.10 (Ref. https://github.com/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Monthly-maintenance-tasks-for-Data-Gen-Toolkit-volunteers)
-* * in the Trailhead (Unit Install CumulusCI) it no longer refers to Python, instead it provides a link to CumulusCI's official documentation
-* * in CumulusCI's official documentation, it says: Download the latest Python 3.9 release; should say 3.10
-* * Aaron is recommending that Windows users go with one release prior to the latest Python release (especially the first few months after new Python comes out, which is typically October each year, until CCI gets updated, which is typically later November)
+** in our project Wiki, Python version has been updated to say version 3.10 (Ref. https://github.com/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Monthly-maintenance-tasks-for-Data-Gen-Toolkit-volunteers)
+** in the Trailhead (Unit Install CumulusCI) it no longer refers to Python, instead it provides a link to CumulusCI's official documentation
+** in CumulusCI's official documentation, it says: Download the latest Python 3.9 release; should say 3.10
+** Aaron is recommending that Windows users go with one release prior to the latest Python release (especially the first few months after new Python comes out, which is typically October each year, until CCI gets updated, which is typically later November)
 * Eileen (working on Windows) offered to help Paul in working on updating the installation docs for Windows
 * * Specifically, many of the screenshots are from an older edition and need updating
 * * Also: Dear Python Project.    That box should be checked by default!
