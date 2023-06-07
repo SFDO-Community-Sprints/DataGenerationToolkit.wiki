@@ -4,13 +4,14 @@ Paul P, Jung M, Aaron C, Eileen K, Jennifer C, Jay D, Cori O
 The main topic of discussion was reviewing Goals List started last meeting.
 
 ##  Goal:  Develop new sample recipes for new Cloud data models
-* Education Cloud (data model available now?)
-* Nonprofit Cloud (soon?)
+* Education Cloud (data model available now)
+* Nonprofit Cloud (data model not yet released to the community)
 
 ## Goal: Finish plug-in things related to Educ + NP data
-* For example, Diverse name provider, or realistic-sounding school names 
-* Allison, Aaron, and Paul have been working on that and will schedule a mini-sprint to finish those off, once scheduled then all project members will be invited if interested)
-* Investigate a way to somehow include those kinds of things in Snowfakery or another place to officially reside in Open Source Commons library
+* Paul opened a Pull Request to Add educational and non-profit fakers, though it is not yet merged
+* It includes realistic-sounding school names, nonprofit org names, departments
+* The merge process should automatically update the Snowfakery documentation (but we'll check to make sure, then promote the news widely)
+* Allison, Aaron, and Paul have been working on Diverse name provider
 
 ## Goal:  Ease the onboarding path for new Snowfakery users
 * Vikki is making her way through onboarding tasks and Trailhead, and will suggest doc improvements and/or ask for help along the way
