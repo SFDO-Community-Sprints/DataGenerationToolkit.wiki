@@ -26,12 +26,16 @@ The main topic of discussion was reviewing Goals List started last meeting.
 ## Goal:  Ease the onboarding path for new Snowfakery users
 * Aaron described recently helping an MVP get started in Snowfakery, suggested a useful addition to our recipe library would be a narrative introduction and a suggested navigation path starting with a small number of the simplest recipes, then let the user proceed on their own path
 * This is still fairly new so I'm repeating it here: Allison created a new tag for “onboarding” issues (suggested improvements) in our repo
+* Ideas for including Snowfakery and/or Data Generation in future Sprint events
+* * People can review and test the ‘getting setup’ process and documentation and make notes about where they are getting stuck, because that seems to be a pain point and you would have a base of users with no existing installs to get info from
+* * Or having tasks that anyone can contribute to if they don’t have experience…what docs or processes can people review or test?
 
 ## Salesforce vs non-Salesforce use of Snowfakery
-* Should we keep up the effort to have Snowfakery be generic and not primarily or exclusively geared to Salesforce?
-* Discussion to be continued in future meetings.
+* Snowfakery documentation is good in a way that it is not centered around Salesforce. Maybe expand the SF examples there?
+* Should we keep up the effort to have Snowfakery be generic and not primarily (or exclusively) geared to Salesforce?
+* This discussion to be continued in future meetings.
 
 ## Continue with regular monthly meetings 😊
-* Next meeting is tentatively scheduled for Wednesday, June  7, at 2PM Eastern / 11AM Pacific.  
+* Next meeting is TBD, as we may have a combined July-August meeting for the summer.  Stay tuned!  
 
 
