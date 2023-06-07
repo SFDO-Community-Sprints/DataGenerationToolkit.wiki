@@ -8,7 +8,7 @@
 # In Visual Studio Code (VS Code)
 * Check your version of SFDX
 `sfdx version`
-* Check if you have Python version >= 3.9
+* Check if you have Python version 3.10 installed
 (`cci version` tells you Python version also)
 * (Windows only) Check your version of pipx
 `pipx --version`
