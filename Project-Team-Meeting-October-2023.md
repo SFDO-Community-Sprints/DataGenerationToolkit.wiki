@@ -10,7 +10,10 @@ Aaron C, Allison L, Eileen K, Jennifer C, Junette T, Jung M, Paul P
     1. If you're confident that it has been resolved or is no longer a concern, close the issue. (No worries, it can be re-opened if necessary, or a new improved issue created.)
     1. If you're unclear as to what's being asked for in the issue, or any questions at all, post a Comment on the issue, it will help move things along!
 
-* Jung is in contact with the GRMS and MSB teams.  Grassroots Mobile Survey team is interested in getting sample data created for use in their package.  Memberships Schema needs the existing recipe updated, and Jung will work on that.
+* As part of our cross-team collaborations, Jung is in contact with the GRMS and MSB teams:
+
+    1. Grassroots Mobile Survey team is interested in getting sample data created for use in their package.  Update description of a new ticket ([Issue 153](https://github.com/SFDO-Community-Sprints/Snowfakery-Recipe-Templates/issues/153)) for test data Snowfakery recipe for GRMS. 
+    1. Update the Membership Schema Snowfakery recipe on our project repository (make it like the newer one on MSB repo)
 
 ## Nonprofit Cloud & Education Cloud
 * Cori got 2 new orgs set up for our team to use, for Sprints and other project stuff; she will let us know when these convert to persistent orgs (and then can have users added).
