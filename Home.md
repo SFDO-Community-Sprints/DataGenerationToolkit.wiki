@@ -13,6 +13,7 @@
 
 # Sprint Notes
 _reverse chronological order, most recent at top_
+1. [October 2023 Chicago Sprint](https://github.com/SFDO-Community-Sprints/DataGenerationToolkit/wiki/October-2023-Chicago-Sprint)
 1. [March 2023 Virtual Sprint](https://github.com/SFDO-Community-Sprints/DataGenerationToolkit/wiki/March-2023-Virtual-Sprint)
 1. [April 2022 Working Session](https://github.com/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Working-Session-4-14-2022)
 1. [March 2022 Mini Sprint](https://github.com/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Mini-Sprint-Notes-March-2022)
