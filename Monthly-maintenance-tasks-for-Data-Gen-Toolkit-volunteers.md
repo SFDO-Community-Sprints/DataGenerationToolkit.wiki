@@ -12,7 +12,7 @@
 (`cci version` tells you Python version also) -- It's quite important not to 
 automatically install the latest version! Sometimes there is a lag before the
 latest version works properly with CumulusCI and Snowfakery.
-* (Windows only) Check your version of pipx
+* Check your version of pipx 
 `pipx --version`
 * Check if you have latest CumulusCI
 `cci version`
