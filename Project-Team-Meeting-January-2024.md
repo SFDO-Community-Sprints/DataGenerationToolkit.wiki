@@ -6,17 +6,14 @@ x
 
 ## Upcoming Events
 * Please vote! Cori has posted a poll in Slack to help decide dates for the upcoming Virtual Sprint will be. The event will be in Central Timezone (so Chicago) and run from 9am CT to 4pm CT each day.  Possibly Thursday, Feb 1 - Friday, Feb 2; or Tuesday, Feb 6 - Wednesday, Feb 7
+
+## Planning for February Virtual Sprint
 * Schedule a Sprint planning meeting for January TBD.
 
-## Project 2024 Goals and Team Roadmap
-* Develop new recipes for the Nonprofit Cloud data model https://developer.salesforce.com/docs/atlas.en-us.nonprofit_cloud.meta/nonprofit_cloud/npc_data_model.htm
-* Develop new recipes for Education Cloud
-* Eileen will ask Cori if we can get a Salesforce employee to give a presentation to our team, something like "Quick start to the NPC data model" so we can jumpstart working on the above goals.
-
-## Miscellaneous
+## Documentation
 x
 
-## Documentation
+## Miscellaneous
 x
 
 ## Continue with regular monthly meetings 😊
