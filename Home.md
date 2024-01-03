@@ -30,7 +30,7 @@ _reverse chronological order, most recent at top_
 
 # Project Meeting Notes
 _reverse chronological order, most recent at top_
-1. [January 2024] (/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Team-Meeting-January-2024)
+1. [January 2024](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Team-Meeting-January-2024)
 1. [December 2023](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Team-Meeting-December-2023)
 1. [November 2023](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Team-Meeting-November-2023)
 1. [October 2023](/SFDO-Community-Sprints/DataGenerationToolkit/wiki/Project-Team-Meeting-October-2023)
