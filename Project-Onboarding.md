@@ -17,10 +17,7 @@ _New volunteers, we're so glad you're here!_
 
 # Some prep you can do on your own
 _these will take some time and you might need some support if you are not familiar with Developer tools.  Project members are available to help you_
-* Review open issues in both of our Github repositories.  you are welcome to 
-    * https://github.com/SFDO-Community-Sprints/DataGenerationToolkit/issues
-    * https://github.com/SFDO-Community-Sprints/Snowfakery-Recipe-Templates/issues
-* To learn to use CumulusCI to collaborate on open source Salesforce applications, work through **all of this Trail:** [Build Applications with CumulusCI](https://trailhead.salesforce.com/en/content/learn/trails/build-applications-with-cumulusci)
+* To learn to use CumulusCI to collaborate on open source Salesforce applications, work through **first four modules of this Trail:** [Build Applications with CumulusCI](https://trailhead.salesforce.com/en/content/learn/trails/build-applications-with-cumulusci)
 * To learn about version control systems, and practice using Git, GitHub, and the VS command-line interface, work through the **first three modules of this Trail:** [Set Up Your Workspace and Install Developer Tools](https://trailhead.salesforce.com/en/content/learn/trails/set-up-your-workspace-and-install-developer-tools)
 * If you are working on Recipes, come to the sprint with a Scratch Org or Sandbox with NPSP installed
   * Please do NOT use a Production environment during the sprint!
@@ -28,6 +25,9 @@ _these will take some time and you might need some support if you are not famili
   * Scratch org commands
     * EDA: `cci flow run eda:trial_org --org dev --default` 
     * NPSP: `cci flow run npsp:install_prod --org dev` OR clone the recipe templates repo and then `cci flow run npsp_scratch --org dev`
+* Review open issues in both of our Github repositories.  you are welcome to 
+    * https://github.com/SFDO-Community-Sprints/DataGenerationToolkit/issues
+    * https://github.com/SFDO-Community-Sprints/Snowfakery-Recipe-Templates/issues
 
 # Support
 * Join Snowfakery Recipe Writers slack channel for support - project leaders are monitoring this channel and we can help!
